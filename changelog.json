@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.2.4",
+    "name": "BitCraft Planner v0.2.4",
+    "date": "2026-12-03",
+    "changes": [
+      "Fixed Add Target modal closing when dragging text selection outside the modal window."
+    ]
+  },
+  {
     "version": "0.2.3",
     "name": "BitCraft Planner v0.2.3",
     "date": "2026-12-03",
