@@ -1,0 +1,106 @@
+[
+  {
+    "version": "0.2.0",
+    "name": "BitCraft Planner v0.2.0",
+    "date": "2026-12-03",
+    "changes": [
+      "Green: Up to date`n- Yellow: Update available`n- Red: Updater offline"
+    ]
+  },
+  {
+    "version": "0.1.9",
+    "name": "BitCraft Planner v0.1.9",
+    "date": "2026-12-03",
+    "changes": [
+      "Made updater banners overlay without displacing the Active Plan card",
+      "Standardized Windows updates to the current-user NSIS installer"
+    ]
+  },
+  {
+    "version": "0.1.8",
+    "name": "BitCraft Planner v0.1.8",
+    "date": "2026-12-03",
+    "changes": [
+      "Kept the quick search bar fixed during updater loading",
+      "Normalized NPC item labels and the Reforging Stabilizer spelling"
+    ]
+  },
+  {
+    "version": "0.1.7",
+    "name": "BitCraft Planner v0.1.7",
+    "date": "2026-12-03",
+    "changes": [
+      "Fixed updater ACL permissions",
+      "Enabled update checks, downloads, installation, and relaunch"
+    ]
+  },
+  {
+    "version": "0.1.6",
+    "name": "BitCraft Planner v0.1.6",
+    "date": "2026-12-03",
+    "changes": [
+      "Added updater reachability status next to Game Data",
+      "Added manual updater recheck button",
+      "Added visible updater error diagnostics"
+    ]
+  },
+  {
+    "version": "0.1.5",
+    "name": "BitCraft Planner v0.1.5",
+    "date": "2026-12-03",
+    "changes": [
+      "Ore Piece cards now default to Extract Ore Piece recipes",
+      "Updated application and taskbar icon to the Mythic Astralite Hammer"
+    ]
+  },
+  {
+    "version": "0.1.4",
+    "name": "BitCraft Planner v0.1.4",
+    "date": "2026-12-03",
+    "changes": [
+      "Added public GitHub Pages updater support",
+      "Configured future automatic update checks through the public update host",
+      "Updated application icon and version label"
+    ]
+  },
+  {
+    "version": "0.1.3",
+    "name": "BitCraft Planner v0.1.3",
+    "date": "2026-12-03",
+    "changes": [
+      "Added the current application version label beside the app title`n- Replaced the default Tauri icon with the Mythic Astralite Hammer"
+    ]
+  },
+  {
+    "version": "0.1.2",
+    "name": "BitCraft Planner v0.1.2",
+    "date": "2026-12-03",
+    "changes": [
+      "Added automatic update checks after launch and every 30 minutes",
+      "Added an update prompt with Install & Restart and Later actions"
+    ]
+  },
+  {
+    "version": "0.1.1",
+    "name": "BitCraft Planner v0.1.1",
+    "date": "2026-12-03",
+    "changes": [
+      "Fixed target quantity editing and recalculation",
+      "Restored Add Target button",
+      "Added horizontal tier scrolling in Gathering List",
+      "Moved tierless and NPC-purchased items into Other / No Tier",
+      "Prevented package and unpack recipes in child recipe trees",
+      "Fixed Water Bucket to default to Fill Water Bucket"
+    ]
+  },
+  {
+    "version": "0.1.0",
+    "name": "BitCraft Planner v0.1.0",
+    "date": "2026-11-30",
+    "changes": [
+      "Initial release of BitCraft Planner — a crafting plan tool for BitCraft.",
+      "**Windows Installer (.msi)** — recommended for most users",
+      "**Windows Setup (.exe)** — alternative NSIS installer"
+    ]
+  }
+]
