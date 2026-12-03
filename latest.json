@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-03T17:03:49Z",
-  "version": "0.2.2",
-  "notes": "Fixed tool and armor crafting recipes (e.g. Luminite Pickaxe) and fixed the Recipes button overlapping Edit/Delete on target cards.",
+  "version": "0.2.3",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTdGTDhpaG5VOFArTFM1d2ErdVhISnRCVElSUXFkaDg1dHBmdjd4WDFRc2tBLzNYL29RQStpWTMxNmlreFdITzM0TmE4VXZGWUZPeWVtazQxY1BjT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3MjEwCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKbGg0VFRHTVFyUnZaU0IrZ0lQTGs5eUJhUEZEVTBaTHJoQ2kxVnV5cXhNb0NjVHZpRitsK1p5bGFobHpUNE10TWg3Q2V3amFESDRIc21wNVM2M3R1QlE9PQo="
+      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.3_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTJINVloancwZWdJRjZrSmwxZFg4TVovNEJQbXJPRk1VM2p6SkFyL21HbVpsYy9KMW9seEJWNU5MNHpoMUlxSGhBSlduNHNzbnZGWlVRQktmamNMR2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI1MzgxCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKemFRNTU4OUkzeTJ5QXBWNXFVcEJVc29tSTQxM0xZSXluZUtTWjhGMTg2Ukt2M1d2Rmw3Z3VFL1RxSjV0a05pZzEvdW5VaE52UEZ0Y1NjeFNYdmFJQXc9PQo="
     }
-  }
+  },
+  "pub_date": "2026-12-03T19:16:53Z",
+  "notes": "Leather recipes now default to Tanned Pelt, and Tiers 3-6 Trunk items show base Forestry gathering levels (30/40/50/60)."
 }
