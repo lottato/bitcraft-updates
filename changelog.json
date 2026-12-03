@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.2.3",
+    "name": "BitCraft Planner v0.2.3",
+    "date": "2026-12-03",
+    "changes": [
+      "Leather recipes now default to stitching Tanned Pelt (e.g. Sturdy Leather defaults to Stitch Sturdy Tanned Pelt instead of Stitch Dried Boot).",
+      "Added base-tier Forestry extraction levels (30, 40, 50, 60) for Tiers 3-6 Trunk cargo items so cards show the lowest possible gathering level."
+    ]
+  },
+  {
     "version": "0.2.2",
     "name": "BitCraft Planner v0.2.2",
     "date": "2026-12-03",
