@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "Fixed updater ACL permissions so update checks, downloads, installation, and relaunch can run.",
-  "pub_date": "2026-12-03T14:09:33Z",
+  "version": "0.1.8",
+  "notes": "Kept the quick search bar fixed during updater checks and normalized NPC item labels.",
+  "pub_date": "2026-12-03T14:39:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTF4K0l3a1VtVlJIR21kN3JtQnl4ZzRjb1l0VU5rREtPTlpLWmlkemZCeHg1TG45OXBxQ2Izd3ZDUWM0Sk9PNEJJMEN6WEhmaDNwbit3aUxTdDcxZEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2OTYyCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuN194NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjcKYVBvSHdCa2FlWjJxclRKU2crVFVQK0FJdUN2ZXZuM2UwNlZOV0FqYjl4dUg3eXRQZW9XcXlReGZ0ME1Nd0lPbGdDbUJNQ1pWa04xZ2R4alRHUis4RGc9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.7_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXdtTmVOODhsb0xnYURtMXpUelFmc0Nwc09QRU1ycTJ1QzJEd3ErdjlVVEhxUWZCbk9MRVUrc1g1OGQxTHF6OGxVVWRhdDg5NGMrek5FdTBRQzBleVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NzQ1CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuOF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjgKS0tTTlV4SDZsbWxyTk41a0tqTEY3VWRhS2dvUUpybG4vTUF4SnREOWx6U3QzS0hrcjV1b0ZHbEJpWlZwZjRHMWk2SkJiUW1ENUZTOGZrWlJjRnpyQmc9PQo=",
+      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.8_x64_en-US.msi"
     }
   }
 }
