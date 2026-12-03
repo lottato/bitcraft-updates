@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Added Up to date, Update available, and Updater offline updater status states.",
-  "pub_date": "2026-12-03T15:11:28Z",
+  "version": "0.2.1",
+  "notes": "Added the changelog modal with release pagination and removed the Hide Completed checkbox.",
+  "pub_date": "2026-12-03T15:38:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTZIdUdEbStkaEFyNDlkT2hVTmRySTBXa25LaVB5MklYdUxUUHFlNkorNkdseGREcEt0M0RBVEwzU2tvMnNPREViZ2RPVGYrbjFiUFp4VERKZkNOQXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNjc5CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKT3MxcnMvR2U5S2trdS85T2RuQ3FDOFJTVElsRXh0M2ZsVjZ2a1FXNERIWkN0TlBzdWdkYndxUFBIYURGWXVxQlc1S1JRZkV3TzVnbnRwcmJxTzFoRGc9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXdOays5blIzQndDRUdkM1RtYkEyUEFJYzgzQmdvTk5LV3NCc1I1bVUreGtIMTNJRU91N0hZWXViV2JXM21RVlE4Rzl6RThWUWswSUgvc0R3K2ZHRndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyMjkzCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKbWZlSXIxVFFHMm1PZS9taE1yTTNQamxMYXpsSU5MN0ZKRlhpNTJWd1JMZGhVd3R4elNVUTZEVGFLd0xUVEFHUW5VUXQ3NUJRZzdwbU9pc2srcm9yQ0E9PQo=",
+      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.2.1_x64-setup.exe"
     }
   }
 }
