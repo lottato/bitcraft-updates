@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Kept the quick search bar fixed during updater checks and normalized NPC item labels.",
-  "pub_date": "2026-12-03T14:39:20Z",
+  "version": "0.1.9",
+  "notes": "Kept updater banners out of layout flow and standardized Windows updates to a current-user NSIS installer.",
+  "pub_date": "2026-12-03T15:00:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXdtTmVOODhsb0xnYURtMXpUelFmc0Nwc09QRU1ycTJ1QzJEd3ErdjlVVEhxUWZCbk9MRVUrc1g1OGQxTHF6OGxVVWRhdDg5NGMrek5FdTBRQzBleVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NzQ1CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuOF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjgKS0tTTlV4SDZsbWxyTk41a0tqTEY3VWRhS2dvUUpybG4vTUF4SnREOWx6U3QzS0hrcjV1b0ZHbEJpWlZwZjRHMWk2SkJiUW1ENUZTOGZrWlJjRnpyQmc9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.8_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTNlc2VoakdXcjFXd1FiSm1vR2tnOVV2Z3FPNy9QMmVBZmFUUjhuNjVZa0lzWTlrWHFNTUpCY1A4TVJweVVNMStwcExEYWxHV01oZkZVQW9Tc2theVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMDQ0CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjkKYy9pZTlISkNvVC8zcG93bEdweVg4d2Y1RmdHb3B1b0ZlVFdkUnNMajZvSXNWZ1ZoRmo4NnJvdjA5d3A5YlR5WW1nbVN2RUFKc0x6bjhnd2k1SEN6Q1E9PQo=",
+      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.9_x64-setup.exe"
     }
   }
 }
