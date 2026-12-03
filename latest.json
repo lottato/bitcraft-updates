@@ -1,11 +1,11 @@
 {
-  "version": "0.1.6",
-  "notes": "Added updater reachability status, manual recheck control, and visible updater error diagnostics.",
-  "pub_date": "2026-12-03T14:03:02Z",
+  "version": "0.1.7",
+  "notes": "Fixed updater ACL permissions so update checks, downloads, installation, and relaunch can run.",
+  "pub_date": "2026-12-03T14:09:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXplWkgrTTh3eGdRS2J6d1hPZFpMTzgrQTJWc3Y0TlE5UDVYZk0wVHEvY3ZnYzNoUTY1R2t1cG5iNS9iMEd1UEN5MXFyZmJZVnNEeFhMdG9tNzhQR3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2NTcyCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuNl94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjYKWTVyWjhEL016V2FBa0xvK0o1SlNHc0NxM3grQXZ2SVVWbEkxc292aWNSTXlKN3BBRlExRjJaRDh6bzRTRHM2K0VJMUFZUWlJL1NPcGJvbDBJVytUQ0E9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.6_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTF4K0l3a1VtVlJIR21kN3JtQnl4ZzRjb1l0VU5rREtPTlpLWmlkemZCeHg1TG45OXBxQ2Izd3ZDUWM0Sk9PNEJJMEN6WEhmaDNwbit3aUxTdDcxZEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA2OTYyCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuN194NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjcKYVBvSHdCa2FlWjJxclRKU2crVFVQK0FJdUN2ZXZuM2UwNlZOV0FqYjl4dUg3eXRQZW9XcXlReGZ0ME1Nd0lPbGdDbUJNQ1pWa04xZ2R4alRHUis4RGc9PQo=",
+      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.7_x64_en-US.msi"
     }
   }
 }
