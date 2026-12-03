@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "Added application version label and Mythic Astralite Hammer app icon.",
-  "pub_date": "2026-12-03T13:15:03Z",
+  "version": "0.1.4",
+  "notes": "Added public GitHub Pages updater support and configured future automatic update checks.",
+  "pub_date": "2026-12-03T13:27:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTk5aHFhNmJacG94YVZTbnArRlI4ZzgzTWdrT0VCVlZqZHFiV0hXNDFpMEhqZXMrRFVpMEtBOXlMTFBhS0NqZVlnZU1hdkh4UFU5TU5rY3FLLzdlNGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAzNjg3CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuM194NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjMKMFZIdThJSlBhRkpya2ZoMTc3c0kxbFpLM3NuOVBjT0o0dFRsK2thMmNUdnY0QUF1TUg4OXpheG1qam1DNkhzY1duTVJSUVpNeE1VMVhKVXdrUnRsQUE9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.3_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXdWVGtmNXJJWlFmNVYwekkwcW81cDFKT3IvLzRtVE5IUzVtMmR2a0x4MU1OTjBtNkZNOVhjbHRrMUtrbm1OUjdKZTNSbFVKTWY5aUlYV3dxNjNUQVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NDE4CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjEuNF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjQKWlU2SU12eXBBNEJjSDdkQ05ONjNWVC9peXFUczVLa05yN2hTQ09IWUxyeUhYRUJyWFFwQkN3dmJhZXB3UWxJWk1MdHBmajZhcjZRV2oyNStMcko4REE9PQo=",
+      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.1.4_x64_en-US.msi"
     }
   }
 }
