@@ -1,11 +1,11 @@
 {
+  "pub_date": "2026-12-03T17:03:49Z",
   "version": "0.2.2",
+  "notes": "Fixed tool and armor crafting recipes (e.g. Luminite Pickaxe) and fixed the Recipes button overlapping Edit/Delete on target cards.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/lottato/BitcraftPlanner/releases/download/v0.2.2/BitCraft.Planner_0.2.2_x64-setup.exe",
+      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.2_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTdGTDhpaG5VOFArTFM1d2ErdVhISnRCVElSUXFkaDg1dHBmdjd4WDFRc2tBLzNYL29RQStpWTMxNmlreFdITzM0TmE4VXZGWUZPeWVtazQxY1BjT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3MjEwCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKbGg0VFRHTVFyUnZaU0IrZ0lQTGs5eUJhUEZEVTBaTHJoQ2kxVnV5cXhNb0NjVHZpRitsK1p5bGFobHpUNE10TWg3Q2V3amFESDRIc21wNVM2M3R1QlE9PQo="
     }
-  },
-  "notes": "Fixed tool and armor crafting recipes (e.g. Luminite Pickaxe) and fixed the Recipes button overlapping Edit/Delete on target cards.",
-  "pub_date": "2026-12-03T17:00:43Z"
+  }
 }
