@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.2.2",
+    "name": "BitCraft Planner v0.2.2",
+    "date": "2026-12-03",
+    "changes": [
+      "Fixed tool and armor crafting recipes (e.g. Luminite Pickaxe) by filtering out unused wrapper items so all rarities resolve their full crafting and reforging chains.",
+      "Fixed the Recipes button overlapping with Edit/Delete buttons on target item cards in the tree view."
+    ]
+  },
+  {
     "version": "0.2.0",
     "name": "BitCraft Planner v0.2.0",
     "date": "2026-12-03",
