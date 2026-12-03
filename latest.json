@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "Added the changelog modal with release pagination and removed the Hide Completed checkbox.",
-  "pub_date": "2026-12-03T15:38:23Z",
+  "version": "0.2.2",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXdOays5blIzQndDRUdkM1RtYkEyUEFJYzgzQmdvTk5LV3NCc1I1bVUreGtIMTNJRU91N0hZWXViV2JXM21RVlE4Rzl6RThWUWswSUgvc0R3K2ZHRndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEyMjkzCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKbWZlSXIxVFFHMm1PZS9taE1yTTNQamxMYXpsSU5MN0ZKRlhpNTJWd1JMZGhVd3R4elNVUTZEVGFLd0xUVEFHUW5VUXQ3NUJRZzdwbU9pc2srcm9yQ0E9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/releases/BitCraft%20Planner_0.2.1_x64-setup.exe"
+      "url": "https://github.com/lottato/BitcraftPlanner/releases/download/v0.2.2/BitCraft.Planner_0.2.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTdGTDhpaG5VOFArTFM1d2ErdVhISnRCVElSUXFkaDg1dHBmdjd4WDFRc2tBLzNYL29RQStpWTMxNmlreFdITzM0TmE4VXZGWUZPeWVtazQxY1BjT1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3MjEwCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKbGg0VFRHTVFyUnZaU0IrZ0lQTGs5eUJhUEZEVTBaTHJoQ2kxVnV5cXhNb0NjVHZpRitsK1p5bGFobHpUNE10TWg3Q2V3amFESDRIc21wNVM2M3R1QlE9PQo="
     }
-  }
+  },
+  "notes": "Fixed tool and armor crafting recipes (e.g. Luminite Pickaxe) and fixed the Recipes button overlapping Edit/Delete on target cards.",
+  "pub_date": "2026-12-03T17:00:43Z"
 }
