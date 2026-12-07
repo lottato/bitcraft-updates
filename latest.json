@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
+  "notes": "Search results in both the top search bar and Add Target modal are now sorted by tier (Tier 1 to 10, followed by tierless items).",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXpTZ1ZqVXRBVHNXb3ZJb2ZFcDl2c2RqQmNGcTN4L3IraE5FY0R6NUpubzJuTHJtdzVaOEo0MXpwcmNiOFN1bzFydG56OEd0akVkL1VxVW15NUVWZ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2NDI5CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKMVdRdW5DMW9pSWJaS3Q1cDc4WEJSS3JBTUppMFNGMnFpTzQzeWFWYVI4WHhEV0VtbzlzVzF1QlpuS3VNWkFFQVMzUGdvSEtXbVNONHE0Ulp1OHhyQUE9PQo=",
-      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.4_x64-setup.exe"
+      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXpnZVJhdnBUOWlwRnhNTk5vVVkrSDhISTBtKzFjY3NYSWFlb1I0NTJJYWx5WnhKNStKVlErUXk4MnphRWJtdTJ1MWtLeVR2T0p1Nll0VXNtUEM0U2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5NTMwCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKVkh4ZDhQRHZ0cGtvNFBVQUFvcTZWcVNDV25jL1NyN05tUmhja1p0NHZyR0l4SXVVcWQvSVFTZ2Q3MjFIQ0Y2S09xWmE5MFVOcUVNbTJxbzEzY01jQ3c9PQo="
     }
   },
-  "notes": "Fixed Add Target modal closing when dragging text selection outside the modal window.",
-  "pub_date": "2026-12-03T19:34:20Z"
+  "pub_date": "2026-12-07T13:19:32Z"
 }
