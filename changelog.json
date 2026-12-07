@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.2.5",
+    "name": "BitCraft Planner v0.2.5",
+    "date": "2026-12-07",
+    "changes": [
+      "Search results in both the top search bar and Add Target modal are now sorted by tier (Tier 1 to 10, followed by tierless items)."
+    ]
+  },
+  {
     "version": "0.2.4",
     "name": "BitCraft Planner v0.2.4",
     "date": "2026-12-03",
