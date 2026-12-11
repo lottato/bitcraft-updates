@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
-  "notes": "Search results in both the top search bar and Add Target modal are now sorted by tier (Tier 1 to 10, followed by tierless items).",
+  "notes": "Added 903 constructible buildings, Gathering List profession badges & scrollbars, and base extraction levels for Ore Chunks, Animals, Plants, Berries, Clay, Stone Carvings, and Fish.",
+  "pub_date": "2026-12-11T01:20:42Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QXpnZVJhdnBUOWlwRnhNTk5vVVkrSDhISTBtKzFjY3NYSWFlb1I0NTJJYWx5WnhKNStKVlErUXk4MnphRWJtdTJ1MWtLeVR2T0p1Nll0VXNtUEM0U2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5NTMwCWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKVkh4ZDhQRHZ0cGtvNFBVQUFvcTZWcVNDV25jL1NyN05tUmhja1p0NHZyR0l4SXVVcWQvSVFTZ2Q3MjFIQ0Y2S09xWmE5MFVOcUVNbTJxbzEzY01jQ3c9PQo="
+      "url": "https://lottato.github.io/bitcraft-updates/BitCraft.Planner_0.2.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR3dqYXBMZjd6QTk2ZDFLUDBLRHA5QUE4c3RwMlc4NmZKTG5PKzF1dkU5dUU4R2RUamdWQzV5cXZHdWxKQTRhby9PamdNbEZJTFdpcnFCN1F4b2JEVUQrS2h0V3pHR3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTUyMDA3CWZpbGU6Qml0Q3JhZnQgUGxhbm5lcl8wLjIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYKQ2J1YjdwK2k4WTRWSWRLSkdid0lhMnJORGNTNEhNczVINDllWnNPTnhNcTl1dDhkVTJUSW5hb0NTMloxSi84UTVRVWFvOXNyME8vRnZhS0EzNGtMRFE9PQo="
     }
   },
-  "pub_date": "2026-12-07T13:19:32Z"
+  "version": "0.2.6"
 }
