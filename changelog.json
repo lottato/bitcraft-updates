@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.2.6",
+    "name": "BitCraft Planner v0.2.6",
+    "date": "2026-12-11",
+    "changes": [
+      "Added 903 constructible buildings and their construction recipes to the planner.",
+      "Buildings now show a 'Built' label with a hammer icon, while crafted items show 'Crafted' with a saw icon.",
+      "Fixed Gathering List plan dropdown not syncing with the active plan.",
+      "Added profession & level badges to Gathering List items and made tier lists stretch to the bottom with internal scrollbars.",
+      "Added/fixed base extraction levels for Ore Chunks, Animals, Plants, Berries, Amber Resin, Clay Lump, Stone Carvings, and Fish."
+    ]
+  },
+  {
     "version": "0.2.5",
     "name": "BitCraft Planner v0.2.5",
     "date": "2026-12-07",
